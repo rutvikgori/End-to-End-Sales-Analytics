@@ -1,0 +1,81 @@
+product_code,product_name,category,cost_price,selling_price
+PRD0001,Wireless Earbuds,Electronics,29,59
+PRD0002,Bluetooth Speaker,Electronics,35,79
+PRD0003,USB-C Hub,Electronics,18,45
+PRD0004,Portable Charger,Electronics,12,29
+PRD0005,Smart Watch Band,Electronics,8,19
+PRD0006,Webcam HD,Electronics,22,49
+PRD0007,LED Desk Lamp,Electronics,15,35
+PRD0008,Keyboard Mechanical,Electronics,40,89
+PRD0009,Mouse Ergonomic,Electronics,14,32
+PRD0010,Monitor Riser,Electronics,20,45
+PRD0011,Cotton T-Shirt,Apparel,5,19
+PRD0012,Denim Jeans,Apparel,18,49
+PRD0013,Running Shoes,Apparel,25,69
+PRD0014,Winter Jacket,Apparel,30,89
+PRD0015,Baseball Cap,Apparel,4,15
+PRD0016,Silk Scarf,Apparel,10,35
+PRD0017,Linen Shorts,Apparel,8,29
+PRD0018,Polo Shirt,Apparel,7,25
+PRD0019,Yoga Pants,Apparel,12,39
+PRD0020,Leather Belt,Apparel,9,28
+PRD0021,Stainless Water Bottle,Home & Kitchen,6,18
+PRD0022,Cutting Board Bamboo,Home & Kitchen,8,22
+PRD0023,Non-Stick Pan,Home & Kitchen,12,34
+PRD0024,Coffee Maker,Home & Kitchen,35,79
+PRD0025,Blender Pro,Home & Kitchen,28,65
+PRD0026,Knife Set Chef,Home & Kitchen,20,55
+PRD0027,Toaster 4-Slice,Home & Kitchen,18,42
+PRD0028,Spice Rack Rotating,Home & Kitchen,10,28
+PRD0029,Silicone Spatula Set,Home & Kitchen,4,12
+PRD0030,Cast Iron Skillet,Home & Kitchen,15,40
+PRD0031,Yoga Mat Premium,Sports & Outdoors,10,29
+PRD0032,Resistance Bands,Sports & Outdoors,5,15
+PRD0033,Camping Tent 2P,Sports & Outdoors,40,99
+PRD0034,Hiking Backpack 40L,Sports & Outdoors,25,69
+PRD0035,Fitness Tracker,Sports & Outdoors,18,45
+PRD0036,Jump Rope Speed,Sports & Outdoors,3,10
+PRD0037,Foam Roller,Sports & Outdoors,7,19
+PRD0038,Water Bottle Sport,Sports & Outdoors,4,12
+PRD0039,Cycling Gloves,Sports & Outdoors,6,18
+PRD0040,Swim Goggles,Sports & Outdoors,5,14
+PRD0041,Vitamin C Serum,Beauty & Health,8,24
+PRD0042,Sunscreen SPF50,Beauty & Health,6,18
+PRD0043,Hair Dryer Ionic,Beauty & Health,20,52
+PRD0044,Electric Toothbrush,Beauty & Health,15,39
+PRD0045,Face Moisturizer,Beauty & Health,9,28
+PRD0046,Lip Balm Organic,Beauty & Health,2,7
+PRD0047,Shampoo Argan,Beauty & Health,5,16
+PRD0048,Body Lotion Aloe,Beauty & Health,4,13
+PRD0049,Nail Polish Set,Beauty & Health,6,15
+PRD0050,Massage Gun Mini,Beauty & Health,25,59
+PRD0051,Best Seller Novel,Books & Media,3,14
+PRD0052,Cookbook Healthy,Books & Media,5,22
+PRD0053,Business Strategy,Books & Media,4,18
+PRD0054,Sci-Fi Anthology,Books & Media,3,15
+PRD0055,Art History Guide,Books & Media,6,25
+PRD0056,Children Picture Book,Books & Media,2,10
+PRD0057,Language Workbook,Books & Media,4,16
+PRD0058,Travel Photography,Books & Media,8,30
+PRD0059,Self-Help Journal,Books & Media,3,12
+PRD0060,Graphic Novel,Books & Media,5,20
+PRD0061,Notebook Premium A5,Office Supplies,2,8
+PRD0062,Ballpoint Pen Set,Office Supplies,3,10
+PRD0063,Desk Organizer,Office Supplies,7,22
+PRD0064,Whiteboard Magnetic,Office Supplies,12,35
+PRD0065,Sticky Notes Pack,Office Supplies,1,4
+PRD0066,File Folders 50pk,Office Supplies,4,12
+PRD0067,Stapler Heavy Duty,Office Supplies,5,14
+PRD0068,Tape Dispenser,Office Supplies,2,6
+PRD0069,Paper Shredder Mini,Office Supplies,18,45
+PRD0070,Label Maker,Office Supplies,15,38
+PRD0071,Board Game Classic,Toys & Games,8,25
+PRD0072,Puzzle 1000pc,Toys & Games,5,18
+PRD0073,Building Blocks Set,Toys & Games,12,35
+PRD0074,Remote Control Car,Toys & Games,15,40
+PRD0075,Card Game Strategy,Toys & Games,4,14
+PRD0076,Plush Toy Bear,Toys & Games,6,19
+PRD0077,Educational Globe,Toys & Games,10,30
+PRD0078,Art Supply Kit,Toys & Games,7,22
+PRD0079,Science Experiment Set,Toys & Games,9,28
+PRD0080,Outdoor Kite Large,Toys & Games,5,16

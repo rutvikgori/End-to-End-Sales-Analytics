@@ -1,0 +1,16 @@
+market_code,market_name,country
+MKT001,New York Metro,United States
+MKT002,Los Angeles Basin,United States
+MKT003,Chicago Midwest,United States
+MKT004,London Greater,United Kingdom
+MKT005,Paris Île-de-France,France
+MKT006,Frankfurt Rhine,Germany
+MKT007,Mumbai Western,India
+MKT008,Delhi NCR,India
+MKT009,Tokyo Kanto,Japan
+MKT010,Sydney Metro,Australia
+MKT011,Toronto GTA,Canada
+MKT012,São Paulo Metro,Brazil
+MKT013,Dubai Emirates,UAE
+MKT014,Singapore Central,Singapore
+MKT015,Lagos Metro,Nigeria

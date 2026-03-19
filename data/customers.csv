@@ -1,0 +1,501 @@
+customer_code,customer_name,customer_type,region,signup_date
+CUS0001,Ethan Davis,B2C,Middle East & Africa,2021-05-16
+CUS0002,Joseph Rodriguez,B2B,Europe,2020-06-27
+CUS0003,Emma Tanaka,B2C,South America,2021-03-23
+CUS0004,Joseph Santos,B2B,Europe,2021-02-11
+CUS0005,Mia Park,B2C,Europe,2021-07-23
+CUS0006,James Hernandez,B2B,Middle East & Africa,2021-07-23
+CUS0007,Elizabeth Anderson,Wholesale,Middle East & Africa,2020-07-28
+CUS0008,Jennifer Wang,B2C,Middle East & Africa,2023-05-21
+CUS0009,Thomas Williams,B2B,Europe,2020-09-12
+CUS0010,Arun Garcia,B2B,Europe,2022-01-10
+CUS0011,Liam Wilson,B2B,South America,2023-09-16
+CUS0012,Joseph Martin,Wholesale,Asia-Pacific,2020-07-25
+CUS0013,Arun Jackson,B2C,Middle East & Africa,2020-11-29
+CUS0014,Nancy Singh,B2C,Middle East & Africa,2023-12-08
+CUS0015,Zoe Jones,B2B,Asia-Pacific,2022-12-29
+CUS0016,Jessica Hernandez,B2C,Middle East & Africa,2023-08-03
+CUS0017,Charlotte Thomas,B2B,South America,2021-04-14
+CUS0018,Robert Patel,B2C,South America,2021-03-08
+CUS0019,Liam Patel,B2C,North America,2022-03-21
+CUS0020,Mia Müller,B2C,Asia-Pacific,2021-05-20
+CUS0021,Charlotte Moore,B2B,North America,2023-04-10
+CUS0022,Priya Chen,B2C,Asia-Pacific,2022-11-09
+CUS0023,Sofia Garcia,B2B,South America,2020-11-09
+CUS0024,Ethan Hernandez,B2B,North America,2023-05-06
+CUS0025,John Wang,B2C,North America,2022-12-19
+CUS0026,Thomas Smith,B2B,South America,2023-10-28
+CUS0027,Oliver Jackson,B2B,Middle East & Africa,2020-08-16
+CUS0028,Christopher Tanaka,B2C,South America,2021-06-23
+CUS0029,Yuki Lopez,B2C,South America,2023-07-04
+CUS0030,Karen Santos,B2B,Asia-Pacific,2022-02-04
+CUS0031,William Smith,B2B,North America,2020-02-09
+CUS0032,Linda Chen,Enterprise,Middle East & Africa,2021-05-05
+CUS0033,Patricia Taylor,Enterprise,South America,2020-06-24
+CUS0034,Sofia Jones,Wholesale,Europe,2020-09-14
+CUS0035,David Schmidt,Wholesale,Asia-Pacific,2021-06-26
+CUS0036,Hana Tanaka,Wholesale,Europe,2023-11-13
+CUS0037,Richard Lee,B2C,Middle East & Africa,2022-06-16
+CUS0038,Hana Suzuki,B2C,Asia-Pacific,2020-05-11
+CUS0039,Lisa Johnson,B2B,Asia-Pacific,2023-04-20
+CUS0040,Joseph Smith,B2C,South America,2021-04-13
+CUS0041,John Williams,Enterprise,South America,2022-11-18
+CUS0042,Jessica Jackson,B2B,Asia-Pacific,2023-01-09
+CUS0043,David Schmidt,B2C,North America,2022-04-13
+CUS0044,Richard Miller,B2C,North America,2021-12-26
+CUS0045,Mei Park,B2C,South America,2023-10-11
+CUS0046,Mia Miller,B2C,Middle East & Africa,2020-08-11
+CUS0047,Jessica Wilson,B2C,North America,2020-10-14
+CUS0048,Mei Lopez,B2C,Asia-Pacific,2020-06-03
+CUS0049,Ahmed Miller,B2C,Europe,2020-01-31
+CUS0050,Jennifer Taylor,B2C,North America,2022-09-12
+CUS0051,Susan Kim,Enterprise,Asia-Pacific,2022-02-15
+CUS0052,James Wang,B2C,North America,2021-08-07
+CUS0053,Mei Silva,B2C,Middle East & Africa,2021-03-21
+CUS0054,Patricia Brown,B2B,South America,2020-04-12
+CUS0055,Emma Schmidt,B2C,Europe,2020-11-18
+CUS0056,Patricia Santos,B2C,Asia-Pacific,2020-05-20
+CUS0057,Noah Jones,B2B,Asia-Pacific,2022-04-06
+CUS0058,Linda Taylor,B2B,South America,2023-06-22
+CUS0059,Jennifer Park,B2B,Europe,2022-12-06
+CUS0060,Charles Moore,B2C,Middle East & Africa,2021-05-03
+CUS0061,Thomas Kim,B2C,Middle East & Africa,2022-07-25
+CUS0062,Charles Jones,B2C,Europe,2023-02-27
+CUS0063,Michael Jones,B2C,Europe,2021-06-27
+CUS0064,David Singh,Enterprise,Asia-Pacific,2022-01-26
+CUS0065,Christopher Hernandez,B2C,Europe,2023-12-11
+CUS0066,Karen Smith,B2B,Europe,2021-09-05
+CUS0067,Lucas Miller,Wholesale,Asia-Pacific,2021-06-25
+CUS0068,Linda Miller,B2B,Asia-Pacific,2021-07-11
+CUS0069,Christopher Anderson,B2B,Asia-Pacific,2023-11-08
+CUS0070,Ethan Moore,B2C,Middle East & Africa,2020-04-14
+CUS0071,Jennifer Tanaka,Enterprise,South America,2020-01-08
+CUS0072,Lisa Rodriguez,B2B,Middle East & Africa,2020-11-26
+CUS0073,Ahmed Tanaka,B2B,South America,2020-06-03
+CUS0074,Elizabeth Williams,Enterprise,Europe,2023-02-05
+CUS0075,Elizabeth Tanaka,B2C,Middle East & Africa,2022-01-16
+CUS0076,Robert Singh,B2C,Asia-Pacific,2023-09-27
+CUS0077,Michael Singh,B2B,North America,2023-06-25
+CUS0078,Elizabeth Taylor,Enterprise,Asia-Pacific,2022-04-24
+CUS0079,Mary Lopez,B2B,Middle East & Africa,2022-04-23
+CUS0080,Lucas Taylor,B2C,South America,2022-02-22
+CUS0081,Robert Schmidt,B2C,North America,2021-12-17
+CUS0082,Karen Thomas,B2C,Asia-Pacific,2022-03-27
+CUS0083,Lisa Jackson,Enterprise,Middle East & Africa,2021-12-20
+CUS0084,Mia Santos,B2C,Europe,2021-11-09
+CUS0085,Mary Davis,Enterprise,Middle East & Africa,2020-12-31
+CUS0086,Emma Moore,B2C,Europe,2022-06-08
+CUS0087,Daniel Patel,B2C,Europe,2020-08-24
+CUS0088,Arun Wilson,B2C,North America,2020-01-04
+CUS0089,Hana Wilson,B2C,South America,2023-09-22
+CUS0090,Lisa Patel,B2B,South America,2021-09-07
+CUS0091,Yuki Lee,B2B,Middle East & Africa,2022-04-04
+CUS0092,Christopher Rodriguez,B2C,North America,2023-10-19
+CUS0093,Barbara Lee,B2C,South America,2021-09-14
+CUS0094,Christopher Anderson,B2C,Europe,2023-05-27
+CUS0095,Mia Patel,B2C,North America,2023-10-15
+CUS0096,Susan Santos,B2C,Asia-Pacific,2023-09-11
+CUS0097,Jennifer Martin,B2C,Europe,2021-11-17
+CUS0098,Jennifer Taylor,B2B,Asia-Pacific,2021-02-11
+CUS0099,Elizabeth Johnson,B2C,North America,2023-06-05
+CUS0100,John Müller,B2C,Europe,2021-02-02
+CUS0101,Arun Silva,B2C,Asia-Pacific,2023-09-05
+CUS0102,James Miller,B2B,Asia-Pacific,2020-12-26
+CUS0103,Hana Müller,B2C,Asia-Pacific,2020-09-05
+CUS0104,Fatima Rodriguez,Enterprise,Europe,2023-02-18
+CUS0105,Noah Patel,Wholesale,North America,2023-06-08
+CUS0106,Yuki Tanaka,Enterprise,Europe,2022-07-02
+CUS0107,William Schmidt,B2C,Asia-Pacific,2023-07-29
+CUS0108,Sarah Silva,B2B,Middle East & Africa,2022-06-19
+CUS0109,John Martin,B2C,Middle East & Africa,2021-10-16
+CUS0110,Oliver Garcia,B2C,Asia-Pacific,2022-02-23
+CUS0111,Elizabeth Anderson,B2C,North America,2021-11-08
+CUS0112,Oliver Müller,B2C,Asia-Pacific,2022-05-10
+CUS0113,Arun Johnson,Enterprise,Europe,2022-02-18
+CUS0114,Carlos Smith,Wholesale,Middle East & Africa,2022-03-09
+CUS0115,Wei Thomas,B2C,Middle East & Africa,2022-06-11
+CUS0116,Sofia Johnson,B2C,North America,2020-12-04
+CUS0117,Fatima Rodriguez,Wholesale,Europe,2020-02-25
+CUS0118,Priya Johnson,B2C,North America,2020-10-04
+CUS0119,Fatima Lopez,B2C,North America,2021-11-01
+CUS0120,Susan Müller,B2C,North America,2021-07-23
+CUS0121,Wei Moore,Enterprise,North America,2020-02-09
+CUS0122,Oliver Brown,Wholesale,Middle East & Africa,2021-04-04
+CUS0123,Mia Jones,B2B,South America,2020-03-04
+CUS0124,Jessica Wilson,Enterprise,Europe,2020-11-08
+CUS0125,Jessica Rodriguez,B2C,South America,2023-03-01
+CUS0126,Susan Müller,B2B,Middle East & Africa,2020-12-09
+CUS0127,Noah Davis,B2B,Asia-Pacific,2021-09-29
+CUS0128,Michael Johnson,Wholesale,Europe,2023-10-19
+CUS0129,Arun Kim,Wholesale,Asia-Pacific,2020-06-04
+CUS0130,Emma Taylor,B2C,Middle East & Africa,2023-11-02
+CUS0131,Noah Davis,B2B,Europe,2020-03-25
+CUS0132,Daniel Tanaka,B2B,South America,2022-11-02
+CUS0133,Mia Kumar,B2C,North America,2022-09-30
+CUS0134,Michael Tanaka,Wholesale,North America,2023-12-19
+CUS0135,Elizabeth Tanaka,B2C,Europe,2023-08-25
+CUS0136,Sarah Schmidt,B2C,Europe,2021-07-03
+CUS0137,Charles Taylor,Enterprise,South America,2021-07-25
+CUS0138,Ahmed Taylor,B2B,Europe,2023-06-03
+CUS0139,Lucas Wang,B2C,North America,2021-10-27
+CUS0140,Barbara Silva,B2C,Middle East & Africa,2021-11-28
+CUS0141,Sarah Jackson,B2B,Europe,2021-01-26
+CUS0142,Jennifer Taylor,B2B,North America,2023-02-11
+CUS0143,Jessica Schmidt,B2B,North America,2022-07-06
+CUS0144,Mary Garcia,B2C,North America,2023-11-17
+CUS0145,Jessica Lee,B2B,Middle East & Africa,2022-08-27
+CUS0146,Charlotte Singh,B2C,Europe,2021-11-08
+CUS0147,Daniel Müller,B2C,Middle East & Africa,2021-04-17
+CUS0148,Linda Wilson,B2C,Europe,2023-11-14
+CUS0149,Barbara Wilson,B2C,North America,2021-07-20
+CUS0150,Emma Martin,Wholesale,Asia-Pacific,2021-08-29
+CUS0151,Joseph Chen,B2C,South America,2023-12-21
+CUS0152,Oliver Rodriguez,B2C,South America,2023-02-07
+CUS0153,Christopher Rodriguez,B2B,North America,2020-07-29
+CUS0154,James Martin,B2C,North America,2021-11-28
+CUS0155,Barbara Brown,B2C,North America,2020-08-21
+CUS0156,John Kim,B2C,Europe,2023-07-13
+CUS0157,Zoe Brown,B2C,Europe,2021-09-14
+CUS0158,Jennifer Taylor,B2C,North America,2023-05-26
+CUS0159,Noah Thomas,B2B,North America,2022-07-11
+CUS0160,Ahmed Lee,Enterprise,North America,2021-09-17
+CUS0161,Liam Brown,B2B,South America,2021-03-01
+CUS0162,Ethan Anderson,B2C,South America,2020-11-17
+CUS0163,Jessica Lopez,B2B,Asia-Pacific,2020-01-06
+CUS0164,Wei Suzuki,B2B,North America,2021-08-19
+CUS0165,Robert Thomas,B2C,Middle East & Africa,2023-12-10
+CUS0166,Fatima Jones,B2B,Middle East & Africa,2023-07-04
+CUS0167,Emma Wilson,B2C,Europe,2021-04-05
+CUS0168,Mia Martinez,Enterprise,Asia-Pacific,2020-05-26
+CUS0169,Patricia Hernandez,B2B,Europe,2023-03-11
+CUS0170,Christopher Suzuki,B2C,Middle East & Africa,2023-12-04
+CUS0171,Priya Jackson,B2C,North America,2022-06-15
+CUS0172,Jennifer Williams,Enterprise,Middle East & Africa,2023-05-21
+CUS0173,Thomas Johnson,B2C,Europe,2023-04-17
+CUS0174,Mary Jackson,B2B,Asia-Pacific,2022-08-21
+CUS0175,Hana Suzuki,Enterprise,Asia-Pacific,2023-04-13
+CUS0176,Mei Silva,Wholesale,North America,2021-12-13
+CUS0177,Wei Kumar,B2C,South America,2020-11-25
+CUS0178,Lisa Park,B2B,Middle East & Africa,2023-09-18
+CUS0179,Priya Williams,B2C,Middle East & Africa,2021-05-31
+CUS0180,Charles Davis,Wholesale,North America,2022-11-19
+CUS0181,James Müller,B2C,Asia-Pacific,2022-11-27
+CUS0182,Nancy Silva,B2B,South America,2021-02-20
+CUS0183,Sarah Rodriguez,Wholesale,North America,2023-12-01
+CUS0184,Sofia Davis,B2C,Europe,2021-05-05
+CUS0185,William Lee,B2B,Europe,2022-04-15
+CUS0186,Jennifer Thomas,Wholesale,South America,2022-08-03
+CUS0187,Linda Martinez,B2C,Middle East & Africa,2022-11-08
+CUS0188,Sarah Park,Enterprise,North America,2021-05-14
+CUS0189,Fatima Martinez,B2C,Europe,2022-11-06
+CUS0190,David Jones,B2C,North America,2021-11-27
+CUS0191,Yuki Jackson,Enterprise,Middle East & Africa,2021-09-03
+CUS0192,Emma Silva,Enterprise,North America,2023-01-08
+CUS0193,Carlos Singh,B2C,Europe,2022-02-11
+CUS0194,Fatima Patel,Enterprise,Asia-Pacific,2023-03-17
+CUS0195,Arun Thomas,Enterprise,North America,2020-03-30
+CUS0196,Charles Schmidt,B2B,North America,2022-03-01
+CUS0197,Lucas Martinez,B2C,South America,2020-09-15
+CUS0198,Yuki Kumar,Enterprise,North America,2020-07-23
+CUS0199,Hana Müller,B2C,Asia-Pacific,2022-04-19
+CUS0200,Mia Martinez,B2C,Middle East & Africa,2021-11-24
+CUS0201,Ava Kim,B2B,Middle East & Africa,2023-10-13
+CUS0202,Oliver Wang,Wholesale,North America,2023-01-13
+CUS0203,Robert Jones,B2C,Middle East & Africa,2021-04-10
+CUS0204,Jennifer Tanaka,Wholesale,South America,2022-06-27
+CUS0205,William Lee,Enterprise,South America,2021-10-26
+CUS0206,Patricia Martin,B2C,North America,2020-10-25
+CUS0207,Jessica Park,B2B,Asia-Pacific,2020-12-14
+CUS0208,Barbara Garcia,B2B,North America,2023-06-23
+CUS0209,Zoe Taylor,B2C,Europe,2020-10-20
+CUS0210,Joseph Müller,B2B,North America,2021-06-06
+CUS0211,Lucas Smith,Enterprise,North America,2021-08-12
+CUS0212,Zoe Hernandez,B2C,Middle East & Africa,2023-04-18
+CUS0213,Karen Tanaka,B2B,North America,2021-09-10
+CUS0214,Richard Wang,Enterprise,South America,2021-04-30
+CUS0215,Arun Singh,B2B,Middle East & Africa,2020-02-14
+CUS0216,Lucas Kim,B2C,Europe,2023-11-05
+CUS0217,Patricia Silva,Enterprise,Middle East & Africa,2021-04-16
+CUS0218,Noah Singh,B2C,Asia-Pacific,2023-06-25
+CUS0219,Thomas Rodriguez,B2B,South America,2021-09-24
+CUS0220,Ahmed Williams,B2B,Asia-Pacific,2020-07-03
+CUS0221,Christopher Patel,B2B,Asia-Pacific,2021-02-15
+CUS0222,David Chen,B2C,Middle East & Africa,2020-12-02
+CUS0223,Thomas Schmidt,Wholesale,Middle East & Africa,2021-11-24
+CUS0224,Linda Müller,Wholesale,Asia-Pacific,2021-04-07
+CUS0225,Zoe Kim,Wholesale,Europe,2022-01-19
+CUS0226,Jennifer Kim,B2C,Europe,2020-09-10
+CUS0227,Fatima Chen,B2B,Middle East & Africa,2023-04-12
+CUS0228,Arun Chen,B2C,Asia-Pacific,2022-08-23
+CUS0229,Mary Patel,Enterprise,Asia-Pacific,2023-08-19
+CUS0230,John Müller,Enterprise,Middle East & Africa,2023-08-22
+CUS0231,Wei Davis,B2C,South America,2021-09-15
+CUS0232,Sofia Davis,B2C,Europe,2020-10-04
+CUS0233,Arun Müller,B2C,Europe,2022-05-08
+CUS0234,Emma Martinez,Enterprise,South America,2022-09-29
+CUS0235,Ava Park,Wholesale,Middle East & Africa,2020-03-08
+CUS0236,Nancy Anderson,B2C,Asia-Pacific,2022-01-12
+CUS0237,Michael Chen,B2C,Middle East & Africa,2020-05-04
+CUS0238,Priya Jackson,B2C,South America,2022-07-20
+CUS0239,Jennifer Anderson,B2B,Europe,2020-02-13
+CUS0240,Patricia Kumar,B2C,Asia-Pacific,2023-03-02
+CUS0241,Susan Jones,Enterprise,Europe,2021-02-28
+CUS0242,Emma Anderson,Enterprise,Asia-Pacific,2021-11-03
+CUS0243,Elizabeth Smith,B2C,Asia-Pacific,2020-09-23
+CUS0244,Oliver Moore,B2B,South America,2023-09-15
+CUS0245,Mary Rodriguez,B2C,Asia-Pacific,2023-04-20
+CUS0246,Charles Johnson,B2C,South America,2020-09-16
+CUS0247,Wei Davis,B2B,North America,2022-07-07
+CUS0248,Nancy Santos,B2B,North America,2022-10-28
+CUS0249,Joseph Williams,B2B,Europe,2021-09-09
+CUS0250,Fatima Johnson,B2C,North America,2022-04-02
+CUS0251,Mei Miller,B2C,North America,2020-05-30
+CUS0252,Jennifer Patel,B2B,South America,2020-09-15
+CUS0253,Sarah Patel,B2C,Europe,2022-12-22
+CUS0254,Christopher Müller,B2C,North America,2020-07-22
+CUS0255,Linda Anderson,B2C,Asia-Pacific,2022-04-27
+CUS0256,Lisa Müller,B2C,South America,2021-10-02
+CUS0257,Mei Patel,B2B,Middle East & Africa,2020-11-08
+CUS0258,Zoe Schmidt,B2C,South America,2020-07-09
+CUS0259,Mei Miller,B2B,Middle East & Africa,2020-09-23
+CUS0260,Charlotte Brown,B2B,Europe,2023-02-24
+CUS0261,Lisa Davis,B2C,North America,2020-04-15
+CUS0262,Christopher Lee,B2C,Europe,2022-11-05
+CUS0263,Susan Martinez,B2B,Asia-Pacific,2020-08-09
+CUS0264,Daniel Chen,B2C,Middle East & Africa,2023-03-21
+CUS0265,Joseph Tanaka,Enterprise,Europe,2023-06-10
+CUS0266,Zoe Johnson,B2B,Middle East & Africa,2020-02-29
+CUS0267,Barbara Jackson,B2B,Middle East & Africa,2021-11-26
+CUS0268,Daniel Smith,B2C,Asia-Pacific,2023-03-05
+CUS0269,Lucas Kim,B2C,South America,2020-07-06
+CUS0270,Hana Anderson,B2C,North America,2021-11-29
+CUS0271,William Chen,B2C,Middle East & Africa,2023-03-08
+CUS0272,Noah Garcia,Enterprise,Asia-Pacific,2020-11-18
+CUS0273,Ava Brown,B2B,Middle East & Africa,2022-06-26
+CUS0274,Lucas Tanaka,B2C,North America,2022-04-28
+CUS0275,Sarah Anderson,B2B,South America,2021-12-07
+CUS0276,Mei Davis,B2C,Europe,2022-09-23
+CUS0277,Hana Lee,B2C,North America,2023-05-12
+CUS0278,Patricia Smith,B2C,Asia-Pacific,2020-10-08
+CUS0279,Thomas Martin,B2C,South America,2022-10-15
+CUS0280,Mei Lopez,B2C,Europe,2023-12-12
+CUS0281,Joseph Santos,B2B,Middle East & Africa,2020-05-27
+CUS0282,Priya Williams,B2C,North America,2020-06-08
+CUS0283,Charles Tanaka,B2B,North America,2021-08-15
+CUS0284,Linda Kim,B2C,Middle East & Africa,2020-12-17
+CUS0285,Ava Müller,Enterprise,Middle East & Africa,2020-06-29
+CUS0286,Mei Miller,B2C,Europe,2022-03-31
+CUS0287,Hana Garcia,B2C,Middle East & Africa,2021-11-26
+CUS0288,Joseph Kumar,B2B,South America,2022-11-11
+CUS0289,Ethan Davis,B2C,Asia-Pacific,2021-12-16
+CUS0290,Daniel Martinez,B2C,Asia-Pacific,2021-06-08
+CUS0291,Richard Lopez,B2B,South America,2020-12-28
+CUS0292,Ethan Silva,B2C,Europe,2023-04-01
+CUS0293,Ahmed Patel,Enterprise,Middle East & Africa,2020-11-05
+CUS0294,Ahmed Jones,B2C,Middle East & Africa,2021-07-16
+CUS0295,Emma Brown,B2C,South America,2021-09-27
+CUS0296,Fatima Suzuki,B2C,Middle East & Africa,2021-08-10
+CUS0297,John Garcia,B2B,Europe,2022-02-26
+CUS0298,Fatima Williams,B2C,Europe,2023-08-27
+CUS0299,Richard Patel,B2B,Europe,2020-11-04
+CUS0300,Patricia Suzuki,B2C,Middle East & Africa,2020-06-21
+CUS0301,Yuki Lopez,B2C,North America,2022-06-18
+CUS0302,Hana Hernandez,B2C,Middle East & Africa,2022-03-04
+CUS0303,Wei Kumar,B2B,South America,2023-07-16
+CUS0304,Mia Kumar,B2C,South America,2023-02-16
+CUS0305,Zoe Wang,B2C,Europe,2020-11-03
+CUS0306,Lisa Garcia,B2B,Asia-Pacific,2021-12-17
+CUS0307,Karen Kim,B2C,South America,2021-09-26
+CUS0308,Charlotte Wang,B2B,Middle East & Africa,2020-09-18
+CUS0309,Lucas Garcia,B2B,North America,2022-11-07
+CUS0310,Nancy Johnson,B2C,Asia-Pacific,2021-03-14
+CUS0311,Lisa Silva,B2C,Asia-Pacific,2020-11-13
+CUS0312,John Martin,Enterprise,South America,2022-11-05
+CUS0313,Oliver Williams,B2B,Europe,2020-09-25
+CUS0314,Noah Wang,B2C,Asia-Pacific,2023-11-19
+CUS0315,Ava Hernandez,B2B,South America,2022-04-21
+CUS0316,Nancy Taylor,Wholesale,Europe,2021-08-06
+CUS0317,Ahmed Thomas,B2C,Middle East & Africa,2022-08-18
+CUS0318,Richard Chen,B2B,Europe,2022-06-21
+CUS0319,Fatima Martin,B2B,Europe,2022-12-16
+CUS0320,Wei Hernandez,Enterprise,Europe,2020-10-10
+CUS0321,Thomas Brown,B2B,Middle East & Africa,2023-02-09
+CUS0322,Michael Davis,B2C,Asia-Pacific,2021-07-12
+CUS0323,Ahmed Santos,B2C,North America,2020-07-06
+CUS0324,Joseph Suzuki,Enterprise,South America,2022-04-29
+CUS0325,Patricia Kim,B2C,Asia-Pacific,2022-03-01
+CUS0326,Jennifer Chen,B2C,Middle East & Africa,2020-07-21
+CUS0327,Mia Kumar,B2B,Asia-Pacific,2020-03-19
+CUS0328,Christopher Schmidt,B2B,Asia-Pacific,2023-12-15
+CUS0329,Carlos Suzuki,B2B,South America,2020-02-08
+CUS0330,Thomas Anderson,Enterprise,Europe,2023-05-31
+CUS0331,Hana Tanaka,B2C,Middle East & Africa,2021-05-01
+CUS0332,Karen Davis,B2C,North America,2023-08-01
+CUS0333,Ava Müller,B2C,North America,2023-05-07
+CUS0334,Oliver Johnson,B2B,Europe,2021-05-10
+CUS0335,Elizabeth Martin,B2C,Europe,2021-12-23
+CUS0336,Jessica Park,B2C,South America,2022-12-08
+CUS0337,Nancy Jones,Wholesale,Europe,2022-11-05
+CUS0338,Yuki Johnson,B2C,North America,2020-03-30
+CUS0339,Ethan Wang,Wholesale,Middle East & Africa,2020-02-03
+CUS0340,Daniel Jones,B2C,South America,2023-04-06
+CUS0341,Lisa Rodriguez,B2C,Europe,2021-11-24
+CUS0342,Mia Lopez,Enterprise,North America,2023-11-25
+CUS0343,Carlos Lopez,Enterprise,South America,2022-07-26
+CUS0344,Robert Martin,B2C,Asia-Pacific,2020-03-26
+CUS0345,Charles Lee,B2C,Europe,2022-08-27
+CUS0346,Thomas Williams,B2B,Asia-Pacific,2021-08-08
+CUS0347,Daniel Brown,Enterprise,Middle East & Africa,2021-07-13
+CUS0348,Linda Chen,B2C,North America,2022-06-19
+CUS0349,Arun Kumar,Wholesale,North America,2023-11-18
+CUS0350,Sofia Chen,Wholesale,Europe,2021-06-30
+CUS0351,Jennifer Tanaka,B2C,Europe,2021-01-04
+CUS0352,Oliver Martin,B2C,South America,2021-11-02
+CUS0353,Lucas Martin,B2C,Europe,2022-05-22
+CUS0354,William Suzuki,B2C,South America,2021-12-23
+CUS0355,Ava Tanaka,B2C,South America,2020-06-02
+CUS0356,Lucas Kim,B2C,Asia-Pacific,2020-03-04
+CUS0357,Elizabeth Suzuki,B2C,South America,2021-04-28
+CUS0358,Mia Chen,B2C,Europe,2020-03-07
+CUS0359,Noah Martinez,B2B,Middle East & Africa,2022-01-31
+CUS0360,Ahmed Jones,B2B,Europe,2022-01-21
+CUS0361,Priya Patel,B2B,Asia-Pacific,2020-08-20
+CUS0362,Mary Lopez,B2C,North America,2023-02-24
+CUS0363,Linda Moore,B2B,North America,2021-03-15
+CUS0364,Ava Martin,B2B,North America,2021-02-13
+CUS0365,Linda Rodriguez,Enterprise,North America,2020-12-19
+CUS0366,Ahmed Garcia,Enterprise,Middle East & Africa,2023-09-29
+CUS0367,Daniel Jones,B2C,Middle East & Africa,2021-09-06
+CUS0368,William Lopez,B2B,Europe,2021-04-04
+CUS0369,Linda Wilson,B2B,Asia-Pacific,2022-10-08
+CUS0370,Mary Chen,B2B,Middle East & Africa,2022-08-15
+CUS0371,Charlotte Rodriguez,B2B,South America,2020-05-14
+CUS0372,Karen Kim,Wholesale,North America,2022-12-12
+CUS0373,Wei Park,Enterprise,South America,2020-09-13
+CUS0374,Charles Jones,B2C,Europe,2021-12-06
+CUS0375,David Lopez,B2B,Asia-Pacific,2022-06-05
+CUS0376,Yuki Brown,Enterprise,Europe,2020-11-09
+CUS0377,Karen Hernandez,B2C,Asia-Pacific,2021-12-09
+CUS0378,Hana Martin,Enterprise,Middle East & Africa,2021-02-06
+CUS0379,Ethan Jackson,B2C,Middle East & Africa,2023-06-12
+CUS0380,Oliver Garcia,B2C,Asia-Pacific,2023-04-27
+CUS0381,Emma Martinez,B2C,Europe,2023-05-24
+CUS0382,Lisa Williams,Enterprise,South America,2020-06-15
+CUS0383,Robert Moore,B2B,Europe,2022-05-03
+CUS0384,Ava Johnson,B2C,Europe,2021-08-16
+CUS0385,Mia Lee,B2C,North America,2021-09-01
+CUS0386,Fatima Jones,B2B,Asia-Pacific,2022-06-19
+CUS0387,Wei Schmidt,B2C,Middle East & Africa,2023-05-27
+CUS0388,Elizabeth Patel,Enterprise,Middle East & Africa,2021-12-08
+CUS0389,Priya Rodriguez,B2B,Europe,2023-02-24
+CUS0390,Michael Patel,B2C,South America,2021-07-01
+CUS0391,Ahmed Taylor,B2C,South America,2021-08-17
+CUS0392,Arun Park,B2C,Asia-Pacific,2021-11-01
+CUS0393,Liam Patel,B2C,Asia-Pacific,2022-10-17
+CUS0394,Yuki Müller,B2C,Middle East & Africa,2022-10-15
+CUS0395,Mary Garcia,Wholesale,Europe,2022-07-25
+CUS0396,Jessica Anderson,B2B,South America,2020-04-13
+CUS0397,Christopher Silva,B2B,North America,2021-08-08
+CUS0398,Oliver Smith,Enterprise,North America,2020-10-01
+CUS0399,Thomas Chen,B2B,Middle East & Africa,2020-04-02
+CUS0400,Priya Brown,B2B,Asia-Pacific,2022-01-12
+CUS0401,Charlotte Martin,B2C,Europe,2022-07-11
+CUS0402,Charlotte Jackson,Enterprise,Europe,2023-10-25
+CUS0403,Ava Davis,B2C,South America,2022-03-17
+CUS0404,Nancy Kumar,B2B,Middle East & Africa,2020-10-22
+CUS0405,Richard Santos,B2C,South America,2020-04-02
+CUS0406,Robert Rodriguez,B2B,North America,2022-11-29
+CUS0407,Fatima Martinez,B2B,Europe,2020-10-13
+CUS0408,Charles Patel,B2C,Europe,2021-09-04
+CUS0409,Emma Kumar,B2C,Europe,2022-12-26
+CUS0410,Sofia Lee,B2C,South America,2022-01-24
+CUS0411,Lisa Davis,Wholesale,Europe,2021-09-22
+CUS0412,Ethan Johnson,B2B,Middle East & Africa,2023-09-04
+CUS0413,Emma Thomas,B2B,Europe,2022-09-10
+CUS0414,William Wang,B2C,Asia-Pacific,2020-03-05
+CUS0415,Liam Davis,B2C,North America,2021-10-04
+CUS0416,Wei Martinez,B2C,Asia-Pacific,2022-04-20
+CUS0417,Yuki Schmidt,Enterprise,South America,2023-12-16
+CUS0418,David Anderson,B2B,North America,2022-12-12
+CUS0419,Arun Patel,Wholesale,North America,2022-12-27
+CUS0420,Lisa Singh,B2B,Middle East & Africa,2023-06-03
+CUS0421,Carlos Wilson,Wholesale,Middle East & Africa,2023-02-16
+CUS0422,Karen Thomas,Wholesale,Middle East & Africa,2021-08-14
+CUS0423,Susan Silva,B2C,Middle East & Africa,2023-02-21
+CUS0424,Sarah Martin,B2C,Europe,2022-02-16
+CUS0425,Priya Singh,Wholesale,Asia-Pacific,2021-08-17
+CUS0426,Robert Martin,Wholesale,South America,2021-12-10
+CUS0427,Ahmed Moore,B2B,Asia-Pacific,2021-02-17
+CUS0428,Oliver Jackson,Wholesale,Middle East & Africa,2020-10-08
+CUS0429,Michael Taylor,B2C,Europe,2021-04-07
+CUS0430,Ethan Thomas,B2C,North America,2021-11-07
+CUS0431,Carlos Miller,B2B,Asia-Pacific,2020-01-11
+CUS0432,Charlotte Hernandez,B2C,North America,2022-09-04
+CUS0433,Mia Wilson,B2B,Middle East & Africa,2021-10-19
+CUS0434,Christopher Brown,Enterprise,South America,2023-08-28
+CUS0435,Liam Thomas,B2C,South America,2020-12-24
+CUS0436,Wei Lopez,Wholesale,South America,2022-03-24
+CUS0437,Sofia Lopez,Wholesale,Middle East & Africa,2020-03-17
+CUS0438,James Lee,B2B,South America,2021-11-17
+CUS0439,Christopher Müller,Wholesale,Europe,2022-12-09
+CUS0440,Sofia Rodriguez,Enterprise,North America,2021-07-12
+CUS0441,Richard Davis,B2C,North America,2023-08-20
+CUS0442,Thomas Lopez,B2C,Middle East & Africa,2021-08-27
+CUS0443,Liam Wilson,B2C,North America,2022-05-25
+CUS0444,Yuki Patel,B2C,South America,2021-01-13
+CUS0445,David Schmidt,B2C,Asia-Pacific,2020-01-14
+CUS0446,Thomas Wang,B2C,Middle East & Africa,2021-11-06
+CUS0447,Karen Smith,B2C,Middle East & Africa,2023-11-19
+CUS0448,Jessica Brown,B2B,North America,2021-09-20
+CUS0449,William Kim,B2B,Middle East & Africa,2023-11-14
+CUS0450,Linda Martin,B2C,Asia-Pacific,2021-03-24
+CUS0451,David Schmidt,B2C,Europe,2022-02-04
+CUS0452,Wei Schmidt,B2B,Asia-Pacific,2021-05-21
+CUS0453,Zoe Garcia,B2C,Europe,2023-12-12
+CUS0454,Nancy Jones,Enterprise,South America,2020-05-06
+CUS0455,Charlotte Santos,B2C,Europe,2020-11-02
+CUS0456,William Patel,Enterprise,North America,2020-08-26
+CUS0457,Zoe Anderson,B2B,North America,2020-07-05
+CUS0458,Yuki Suzuki,Enterprise,North America,2020-09-27
+CUS0459,Yuki Park,B2C,South America,2023-02-18
+CUS0460,Fatima Lee,B2B,North America,2021-06-05
+CUS0461,James Anderson,B2B,South America,2022-05-17
+CUS0462,Daniel Jones,B2C,South America,2020-05-21
+CUS0463,Carlos Williams,B2C,Asia-Pacific,2020-10-04
+CUS0464,Mia Park,B2C,North America,2022-07-07
+CUS0465,Arun Wang,B2C,Europe,2020-09-29
+CUS0466,Mia Singh,B2C,Europe,2022-03-15
+CUS0467,Hana Rodriguez,B2B,Asia-Pacific,2020-01-08
+CUS0468,Mary Lee,B2C,Europe,2022-05-18
+CUS0469,Oliver Wang,Enterprise,Asia-Pacific,2022-08-01
+CUS0470,Daniel Martinez,B2C,South America,2020-03-06
+CUS0471,Lucas Park,B2B,South America,2021-05-07
+CUS0472,Susan Jones,B2C,South America,2022-07-03
+CUS0473,Noah Brown,B2C,South America,2022-04-03
+CUS0474,Ahmed Thomas,B2C,South America,2020-10-13
+CUS0475,Yuki Martin,B2C,Europe,2021-10-15
+CUS0476,Liam Patel,B2C,Asia-Pacific,2023-09-14
+CUS0477,Hana Thomas,B2C,Middle East & Africa,2020-05-04
+CUS0478,Charlotte Lopez,B2B,North America,2023-02-12
+CUS0479,Sofia Brown,Wholesale,North America,2022-12-10
+CUS0480,Charles Park,B2C,Middle East & Africa,2022-02-09
+CUS0481,Barbara Schmidt,B2C,Asia-Pacific,2021-09-07
+CUS0482,Elizabeth Müller,Enterprise,Europe,2022-04-25
+CUS0483,Wei Rodriguez,B2C,Middle East & Africa,2021-02-20
+CUS0484,Lisa Garcia,Wholesale,Middle East & Africa,2020-07-08
+CUS0485,Oliver Wilson,B2C,North America,2023-10-11
+CUS0486,Noah Williams,Enterprise,Asia-Pacific,2023-04-18
+CUS0487,Lucas Anderson,B2C,Middle East & Africa,2021-09-12
+CUS0488,James Anderson,Wholesale,South America,2022-09-07
+CUS0489,Jessica Anderson,B2C,Asia-Pacific,2023-02-04
+CUS0490,Charles Martin,B2C,Europe,2023-08-21
+CUS0491,Daniel Lee,B2C,Europe,2022-10-15
+CUS0492,Fatima Miller,Enterprise,North America,2021-10-17
+CUS0493,Susan Chen,B2C,South America,2023-02-26
+CUS0494,Joseph Martinez,B2C,Europe,2023-04-11
+CUS0495,Emma Park,B2C,Asia-Pacific,2021-11-06
+CUS0496,Joseph Wang,B2B,Asia-Pacific,2022-10-19
+CUS0497,Charlotte Kumar,B2C,North America,2023-08-07
+CUS0498,Sofia Müller,B2C,Middle East & Africa,2020-12-12
+CUS0499,David Silva,B2C,Europe,2023-08-07
+CUS0500,Patricia Williams,Enterprise,South America,2023-09-30
